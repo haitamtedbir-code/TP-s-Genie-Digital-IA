@@ -1,0 +1,546 @@
+// MDL v1 utf8
+mevislabVersion = 5.0.0.6
+network {
+  watchlist = ""
+}
+module ImageLoad {
+  internal {
+    frame = "361 437 192 72"
+    moduleGroupName = ""
+    showNetworkPanel = true
+    windows {
+      window _default {
+        geometry = "722 387 473 366"
+        relativePosition = "-0.0005 -0.1240"
+        sizeHint = "473 366"
+        wasOpen = no
+      }
+    }
+  }
+  fields {
+    instanceName = ImageLoad
+    filename = C:/Users/haita/Downloads/TP1_Données/radio_thorax_faible_contraste.png
+    autoLoad = TRUE
+    readRaw = FALSE
+    rawX = 1
+    rawY = 1
+    rawZ = 1
+    rawC = 1
+    rawT = 1
+    rawU = 1
+    dataTypeRaw = "unsigned int8"
+    planarConfig = Contiguous
+    byteOrder = LittleEndian
+    dataOffset = 0
+    pageSizeHint = "0 0 0 0 0 0"
+    suppressErrorLog = FALSE
+    dicomIgnoreHalfVoxelShift = FALSE
+    enableCheckSumTests = FALSE
+  }
+}
+module ImagePropertyConvert {
+  internal {
+    frame = "189 333 152 72"
+    moduleGroupName = ""
+    showNetworkPanel = true
+    windows {
+      window _default {
+        geometry = "1004 249 336 649"
+        relativePosition = "0.1104 -0.2578"
+        sizeHint = "317 649"
+        wasOpen = no
+      }
+    }
+  }
+  fields {
+    instanceName = ImagePropertyConvert
+    changeDimensionInfo = FALSE
+    cDimInfo = ""
+    tDimInfo = ""
+    uDimInfo = ""
+    a00 = 1
+    a01 = 0
+    a02 = 0
+    a03 = 0
+    a10 = 0
+    a11 = 1
+    a12 = 0
+    a13 = 0
+    a20 = 0
+    a21 = 0
+    a22 = 1
+    a23 = 0
+    a30 = 0
+    a31 = 0
+    a32 = 0
+    a33 = 1
+    worldMatrix = "1 0 0 0
+0 1 0 0
+0 0 1 0
+0 0 0 1"
+    changeDatatype = TRUE
+    datatype = float
+    changePageSize = FALSE
+    pageSizeX = 32
+    pageSizeY = 32
+    pageSizeZ = 1
+    pageSizeC = 1
+    pageSizeT = 1
+    pageSizeU = 1
+    changeMinGrayValue = FALSE
+    minGrayValue = 0
+    changeMaxGrayValue = FALSE
+    maxGrayValue = 1
+    changeWorldMatrix = FALSE
+    voxelSizeX = 1
+    voxelSizeY = 1
+    voxelSizeZ = 1
+    autoApply = TRUE
+  }
+}
+module Arithmetic1 {
+  internal {
+    frame = "49 237 128 72"
+    moduleGroupName = ""
+    showNetworkPanel = true
+    windows {
+      window _default {
+        geometry = "818 537 285 66"
+        relativePosition = "0.0005 0.0213"
+        sizeHint = "282 66"
+        wasOpen = no
+      }
+    }
+  }
+  fields {
+    instanceName = Arithmetic1
+    function = Multiply
+    constant = 2.55
+  }
+}
+module Arithmetic1 {
+  internal {
+    frame = "257 197 112 72"
+    moduleGroupName = ""
+    showNetworkPanel = true
+    windows {
+      window _default {
+        geometry = "818 537 285 66"
+        relativePosition = "0.0005 0.0213"
+        sizeHint = "282 66"
+        wasOpen = no
+      }
+    }
+  }
+  fields {
+    instanceName = Arithmetic11
+    function = Add
+    constant = -153
+  }
+}
+module SynchroView2D {
+  internal {
+    frame = "269 13 120 56"
+    moduleGroupName = ""
+    windows {
+      window _default {
+        geometry = "553 369 804 400"
+        relativePosition = "-0.0026 -0.1415"
+        sizeHint = "804 400"
+        wasOpen = no
+      }
+      window Settings {
+        geometry = "718 466 482 209"
+        relativePosition = "-0.0005 -0.0475"
+        sizeHint = "482 209"
+        wasOpen = no
+      }
+    }
+  }
+  fields {
+    instanceName = SynchroView2D
+    leftInventorInputOn = FALSE
+    rightInventorInputOn = FALSE
+    synchSlicing = TRUE
+    synchZooming = TRUE
+    synchTiming = TRUE
+    synchLUTs = FALSE
+    disconnectOnHide = TRUE
+    snapToCenter1 = FALSE
+    snapToCenter2 = FALSE
+    slice1 = 0
+    timepoint1 = 0
+    filterMode = FILTER_LINEAR
+    slice2 = 0
+    timepoint2 = 0
+    lut1w = 1
+    lut1c = 0.5
+    lut2w = 1
+    lut2c = 0.5
+    annotationColor = "0.899999976158142 0.899999976158142 0.899999976158142"
+    borderOn = FALSE
+    drawCurrentPos = FALSE
+    showCurrentPos = FALSE
+    worldPosition = "-8.59580993652344 14.0424690246582 85.9715423583984"
+    background = "0 0 0"
+    useManagedInteraction = FALSE
+  }
+}
+module HistogramEqualization {
+  internal {
+    frame = "469 317 152 56"
+    moduleGroupName = ""
+    windows {
+      window _default {
+        geometry = "875 537 198 63"
+        relativePosition = "0.0073 0.0213"
+        sizeHint = "152 63"
+        wasOpen = no
+      }
+      window _automatic {
+        geometry = "954 280 500 600"
+        relativePosition = "0.1271 -0.2277"
+        sizeHint = "260 225"
+        wasOpen = no
+      }
+    }
+  }
+  fields {
+    instanceName = HistogramEqualization
+    numBins = 256
+    isFloatImage = FALSE
+    shouldOnlyNormalize = FALSE
+  }
+}
+module View2D {
+  internal {
+    frame = "93 13 120 56"
+    moduleGroupName = ""
+    windows {
+      window _default {
+        geometry = "968 309 400 400"
+        relativePosition = "0.1083 -0.1996"
+        sizeHint = "400 400"
+        wasOpen = no
+      }
+      window _automatic {
+        geometry = "709 270 500 600"
+        relativePosition = "-0.0005 -0.2374"
+        sizeHint = "260 225"
+        wasOpen = no
+      }
+    }
+  }
+  fields {
+    instanceName = View2D
+    inventorInputOn = TRUE
+    inventorOutputOn = FALSE
+    view2DExtensionsOn = TRUE
+    startSlice = 0
+    numSlices = 1
+    numXSlices = 1
+    sliceStep = 1
+    slab = 1
+    blendMode = BLEND_REPLACE
+    timePoint = 0
+    maxTimePoint = 0
+    filterMode = FILTER_LINEAR
+    standardKeys = TRUE
+    cineMode = CINE_ZT
+    cineDirection = CINE_FORWARD
+    cineRepeat = CINE_ONCE
+    cineSpeed = 0.1
+    cineAlwaysReset = TRUE
+    snapToCenter = TRUE
+    zoomMode = VIEW2D_AUTO_ZOOM
+    unzoomOnImageChange = FALSE
+    sliceZoom = 1
+    sliceZoomSynced = 1
+    baseColor = "1 1 1"
+    margin = "2 2"
+    sliceOrigin = "0 0"
+    useShaders = TRUE
+    useManagedInteraction = FALSE
+    lutCenter = 127.5
+    lutWidth = 255
+    annotationOn = TRUE
+    annotationMode = ANNO_MODE_AUTO
+    annotationSizeMode = ANNO_SHOW_DETAILED
+    annotationCol = "0.899999976158142 0.899999976158142 0.899999976158142"
+    annotationFontSize = ANNO_SIZE_AUTO
+    annoCoords = Voxel
+    annoCTValue = AsIs
+    borderOn = FALSE
+    borderColor = "0.899999976158142 0.899999976158142 0.899999976158142"
+    valueHighPrecision = TRUE
+    maxPrecision = 4
+    enableSlicing = TRUE
+    showColorChannelValues = FALSE
+    colorChannelSeparator = " / "
+    scaleLUTForNewImage = FALSE
+    computeLUTOnImageChange = TRUE
+  }
+}
+module SoDiagram2D {
+  internal {
+    frame = "505 -83 112 56"
+    moduleGroupName = ""
+    windows {
+      window _default {
+        geometry = "688 239 542 663"
+        relativePosition = "-0.0005 -0.2674"
+        sizeHint = "542 663"
+        wasOpen = no
+      }
+    }
+  }
+  fields {
+    instanceName = SoDiagram2D
+    minX = 0
+    maxX = 65025
+    minY = 0
+    maxY = 59248
+    scaleX = 1
+    scaleY = 1
+    autoRangeX = TRUE
+    autoRangeY = TRUE
+    axisColor = "1 1 1"
+    axisRotation = AXIS_ROTATION_LEFT_BOTTOM
+    titleFontHeight = 14
+    drawDiagramTitle = FALSE
+    diagramTitleString = ""
+    drawGrid = FALSE
+    gridColor = "0.349999994039536 0.349999994039536 0.349999994039536"
+    drawLegend = FALSE
+    legendPlacement = LEGEND_UPPER_RIGHT
+    legendFontHeight = 12
+    autoLimitLegendFontHeight = FALSE
+    zoomAnimationEase = 0.5
+    zoomAnimationEpsilon = 0.0099999998
+    useZoomRestrictions = FALSE
+    minZoomFactor = 0.1
+    maxZoomFactor = 10
+    drawChildrenExtensions = TRUE
+    forwardEventsToChildrenExtensions = TRUE
+    changeLineOpacityForHighlightedCurves = FALSE
+    curveLineOpacityHighlighted = 1
+    changeAreaOpacityForHighlightedCurves = FALSE
+    curveAreaOpacityHighlighted = 1
+    changeLineOpacityForNotHighlightedCurves = FALSE
+    curveLineOpacityNotHighlighted = 0.30000001
+    changeAreaOpacityForNotHighlightedCurves = FALSE
+    curveAreaOpacityNotHighlighted = 0.30000001
+    changeLineStyleForHighlightedCurves = FALSE
+    curveLineStyleHighlighted = 1
+    changeLineStyleForNotHighlightedCurves = FALSE
+    curveLineStyleNotHighlighted = 1
+    changeLineWidthForHighlightedCurves = FALSE
+    curveLineWidthHighlighted = 1
+    changeLineWidthForNotHighlightedCurves = FALSE
+    curveLineWidthNotHighlighted = 1
+    curveIndexHighlighted = ""
+    reorderHighlightedCurves = FALSE
+    borderH = 48
+    borderV = 27
+    autoBorderH = TRUE
+    autoBorderV = TRUE
+    drawAxisX = TRUE
+    drawAxisY = TRUE
+    drawTicksX = TRUE
+    drawTicksY = TRUE
+    drawLabelsX = TRUE
+    drawLabelsY = TRUE
+    drawAxisTitleX = FALSE
+    drawAxisTitleY = FALSE
+    axisTitleStringX = "X [dn]"
+    axisTitleStringY = "Y [dn]"
+    axisTitleFontHeightX = 12
+    axisTitleFontHeightY = 12
+    axisLabelFontHeightX = 12
+    axisLabelFontHeightY = 12
+    tickMinDistance = 30
+    curveColor = "1 1 1"
+    lineStyle = LINE_STYLE_SOLID
+    markerType = MARKER_TYPE_NONE
+    markerSize = 10
+    lineWidth = 1
+    antiAlias = TRUE
+    areaOpacity = 0.5
+    lineOpacity = 1
+    stylePaletteMode = STYLE_PALETTE_INDEX
+  }
+}
+module ImageStatistics {
+  internal {
+    frame = "413 69 120 56"
+    moduleGroupName = ""
+    windows {
+      window _default {
+        geometry = "730 270 454 601"
+        relativePosition = "-0.0016 -0.2374"
+        sizeHint = "454 601"
+        wasOpen = no
+      }
+    }
+  }
+  fields {
+    instanceName = ImageStatistics
+    innerMin = 0
+    innerMax = 1
+    updateMode = AutoUpdate
+    perSlice = FALSE
+    currentSlice = 0
+    lowerWidth = 0
+    upperWidth = 0
+    useMask = FALSE
+  }
+}
+module Histogram {
+  internal {
+    frame = "493 5 120 56"
+    moduleGroupName = ""
+    showNetworkPanel = true
+    windows {
+      window _default {
+        geometry = "759 389 409 364"
+        relativePosition = "0.0021 -0.1221"
+        sizeHint = "409 364"
+        wasOpen = no
+      }
+    }
+  }
+  fields {
+    instanceName = Histogram
+    useMask = FALSE
+    xRange = "Image Min/Max"
+    maskMode = Weights
+    curveType = Line
+    curveStyle = 0
+    curveTitle = ""
+    updateMode = Off
+    useStepFunction = FALSE
+    useZeroAsBinCenter = TRUE
+    useBackgroundValue = FALSE
+    backgroundValue = 0
+    binSize = 1
+    maxBinCount = 25000000
+  }
+}
+module SoExaminerViewer {
+  internal {
+    frame = "237 -99 136 56"
+    moduleGroupName = ""
+    windows {
+      window _viewer {
+        geometry = "757 369 400 400"
+        relativePosition = "-0.0016 -0.1415"
+        sizeHint = "400 400"
+        wasOpen = no
+      }
+    }
+  }
+  fields {
+    instanceName = SoExaminerViewer
+    renderCaching = AUTO
+    boundingBoxCaching = AUTO
+    renderCulling = AUTO
+    pickCulling = AUTO
+    border = FALSE
+    background = "0 0 0"
+    transparency = BLEND
+    antialiasing = FALSE
+    antialiasingNumPasses = 1
+    useSampleBuffers = FALSE
+    numSamples = 8
+    grabKeyFocus = TRUE
+    enableKeyCommands = TRUE
+    snapshotFormat = SNAPSHOT_RGB
+    outputAviFile = ""
+    autoRedrawWhenRecording = TRUE
+    frameRate = 7
+    frameRateAvi = 15
+    outputSnapshotFile = none
+    outputSnapshotFileWritten = none
+    autoIncreaseFile = TRUE
+    showSnapshotWithShell = FALSE
+    snapCount = 0
+    inputDevicesList = ""
+    headlight = TRUE
+    decoration = TRUE
+    popupMenuEnabled = FALSE
+    viewing = TRUE
+    autoClipping = TRUE
+    drawStyle = VIEW_AS_IS
+    interactiveDrawStyle = VIEW_LOW_COMPLEXITY
+    viewAllFlag = FALSE
+    initialCameraOrientation = CAMERA_KEEP_AS_IS
+    applyCameraOrientation = CAMERA_KEEP_AS_IS
+    cameraType = CAMERA_PERSPECTIVE
+    autoApplyUserSettingOrientation = FALSE
+    userSettingOrientation = "0 0 1 0"
+    automaticViewAll = FALSE
+    storeCurrentState = TRUE
+    saveCamera = TRUE
+    cursor = TRUE
+    isCameraStored = TRUE
+    perspective = TRUE
+    stereoViewing = FALSE
+    stereoOffset = 3
+    height = 0.78539819
+    position = "0 0 2.61312580108643"
+    orientation = "0 0 1 0"
+    nearDistance = 1.6131258
+    farDistance = 3.6131258
+    focalDistance = 2.6131258
+    forceRedrawOnInteraction = FALSE
+    button1events = TO_VIEWER
+    button2events = TO_VIEWER
+    button3events = TO_VIEWER
+    keyEvents = TO_VIEWER
+    animationEnabled = FALSE
+    feedback = FALSE
+    feedbackSize = 32
+    mouseInteraction = ""
+    rotationAxis = "0 1 0"
+    rotationAngle = 360
+    rotationSteps = 80
+    recordRotation = TRUE
+    wheelZoomEnabled = TRUE
+    wheelRotationEnabled = TRUE
+  }
+}
+module Arithmetic1 {
+  internal {
+    frame = "529 205 128 72"
+    moduleGroupName = ""
+    showNetworkPanel = true
+    windows {
+      window _default {
+        geometry = "1040 518 285 66"
+        relativePosition = "0.1161 0.0029"
+        sizeHint = "282 66"
+        wasOpen = no
+      }
+    }
+  }
+  fields {
+    instanceName = Arithmetic12
+    function = Multiply
+    constant = 255
+  }
+}
+connections {
+  ImagePropertyConvert.input0 = ImageLoad.output0
+  Arithmetic1.input0 = ImagePropertyConvert.output0
+  Arithmetic11.input0 = Arithmetic1.output0
+  SynchroView2D.inImage1 = ImageLoad.output0
+  SynchroView2D.inImage2 = HistogramEqualization.output0
+  HistogramEqualization.input0 = ImageLoad.output0
+  View2D.inImage = Arithmetic12.output0
+  SoDiagram2D.inCurveList = Histogram.outputHistogramCurve
+  ImageStatistics.input0 = HistogramEqualization.output0
+  Histogram.input0 = Arithmetic12.output0
+  SoExaminerViewer.children = SoDiagram2D.self
+  Arithmetic12.input0 = HistogramEqualization.output0
+}
+networkModel = ""

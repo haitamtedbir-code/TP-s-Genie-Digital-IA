@@ -1,0 +1,392 @@
+// MDL v1 utf8
+mevislabVersion = 5.0.0.6
+network {
+  watchlist = ""
+}
+module ImageLoad {
+  internal {
+    frame = "41 445 128 72"
+    moduleGroupName = ""
+    showNetworkPanel = true
+    windows {
+      window _default {
+        geometry = "723 387 473 366"
+        relativePosition = "0.0000 -0.1240"
+        sizeHint = "473 366"
+        wasOpen = no
+      }
+    }
+  }
+  fields {
+    instanceName = ImageLoad
+    filename = C:/Users/haita/Downloads/TP1_Données/radio_thorax_ref.png
+    autoLoad = TRUE
+    readRaw = FALSE
+    rawX = 1
+    rawY = 1
+    rawZ = 1
+    rawC = 1
+    rawT = 1
+    rawU = 1
+    dataTypeRaw = "unsigned int8"
+    planarConfig = Contiguous
+    byteOrder = LittleEndian
+    dataOffset = 0
+    pageSizeHint = "0 0 0 0 0 0"
+    suppressErrorLog = FALSE
+    dicomIgnoreHalfVoxelShift = FALSE
+    enableCheckSumTests = FALSE
+  }
+}
+module ImagePropertyConvert {
+  internal {
+    frame = "37 341 152 72"
+    moduleGroupName = ""
+    showNetworkPanel = true
+    windows {
+      window _default {
+        geometry = "801 246 336 649"
+        relativePosition = "0.0047 -0.2607"
+        sizeHint = "317 649"
+        wasOpen = no
+      }
+    }
+  }
+  fields {
+    instanceName = ImagePropertyConvert
+    changeDimensionInfo = FALSE
+    cDimInfo = ""
+    tDimInfo = ""
+    uDimInfo = ""
+    a00 = 1
+    a01 = 0
+    a02 = 0
+    a03 = 0
+    a10 = 0
+    a11 = 1
+    a12 = 0
+    a13 = 0
+    a20 = 0
+    a21 = 0
+    a22 = 1
+    a23 = 0
+    a30 = 0
+    a31 = 0
+    a32 = 0
+    a33 = 1
+    worldMatrix = "1 0 0 0
+0 1 0 0
+0 0 1 0
+0 0 0 1"
+    changeDatatype = TRUE
+    datatype = float
+    changePageSize = FALSE
+    pageSizeX = 32
+    pageSizeY = 32
+    pageSizeZ = 1
+    pageSizeC = 1
+    pageSizeT = 1
+    pageSizeU = 1
+    changeMinGrayValue = FALSE
+    minGrayValue = 0
+    changeMaxGrayValue = FALSE
+    maxGrayValue = 1
+    changeWorldMatrix = FALSE
+    voxelSizeX = 1
+    voxelSizeY = 1
+    voxelSizeZ = 1
+    autoApply = TRUE
+  }
+}
+module Arithmetic1 {
+  internal {
+    frame = "57 253 96 72"
+    moduleGroupName = ""
+    showNetworkPanel = true
+    windows {
+      window _default {
+        geometry = "817 537 285 66"
+        relativePosition = "0.0000 0.0213"
+        sizeHint = "282 66"
+        wasOpen = no
+      }
+    }
+  }
+  fields {
+    instanceName = Arithmetic1
+    function = Subtract
+    constant = 255
+  }
+}
+module View2D {
+  internal {
+    frame = "373 29 120 56"
+    moduleGroupName = ""
+    windows {
+      window _default {
+        geometry = "1241 275 400 400"
+        relativePosition = "0.2505 -0.2326"
+        sizeHint = "400 400"
+        wasOpen = no
+      }
+      window Settings {
+        geometry = "829 297 280 546"
+        relativePosition = "0.0047 -0.2112"
+        sizeHint = "261 546"
+        wasOpen = no
+      }
+      window Viewer {
+        geometry = "759 370 400 400"
+        relativePosition = "-0.0005 -0.1405"
+        sizeHint = "400 400"
+        wasOpen = no
+      }
+      window _automatic {
+        geometry = "724 271 500 600"
+        relativePosition = "0.0073 -0.2364"
+        sizeHint = "260 225"
+        wasOpen = no
+      }
+    }
+  }
+  fields {
+    instanceName = View2D
+    inventorInputOn = TRUE
+    inventorOutputOn = FALSE
+    view2DExtensionsOn = TRUE
+    startSlice = 0
+    numSlices = 1
+    numXSlices = 1
+    sliceStep = 1
+    slab = 1
+    blendMode = BLEND_REPLACE
+    timePoint = 0
+    maxTimePoint = 0
+    filterMode = FILTER_LINEAR
+    standardKeys = TRUE
+    cineMode = CINE_ZT
+    cineDirection = CINE_FORWARD
+    cineRepeat = CINE_ONCE
+    cineSpeed = 0.1
+    cineAlwaysReset = TRUE
+    snapToCenter = TRUE
+    zoomMode = VIEW2D_AUTO_ZOOM
+    unzoomOnImageChange = FALSE
+    sliceZoom = 1
+    sliceZoomSynced = 1
+    baseColor = "1 1 1"
+    margin = "2 2"
+    sliceOrigin = "0 0"
+    useShaders = TRUE
+    useManagedInteraction = FALSE
+    lutCenter = 127.511352539063
+    lutWidth = 255.022705078125
+    annotationOn = TRUE
+    annotationMode = ANNO_MODE_AUTO
+    annotationSizeMode = ANNO_SHOW_DETAILED
+    annotationCol = "0.899999976158142 0.899999976158142 0.899999976158142"
+    annotationFontSize = ANNO_SIZE_AUTO
+    annoCoords = Voxel
+    annoCTValue = AsIs
+    borderOn = FALSE
+    borderColor = "0.899999976158142 0.899999976158142 0.899999976158142"
+    valueHighPrecision = TRUE
+    maxPrecision = 4
+    enableSlicing = TRUE
+    showColorChannelValues = FALSE
+    colorChannelSeparator = " / "
+    scaleLUTForNewImage = FALSE
+    computeLUTOnImageChange = TRUE
+  }
+}
+module ImageStatistics {
+  internal {
+    frame = "165 37 120 56"
+    moduleGroupName = ""
+    windows {
+      window _default {
+        geometry = "1235 208 454 601"
+        relativePosition = "0.2615 -0.2975"
+        sizeHint = "454 601"
+        wasOpen = no
+      }
+    }
+  }
+  fields {
+    instanceName = ImageStatistics
+    innerMin = 0
+    innerMax = 1
+    updateMode = AutoUpdate
+    perSlice = FALSE
+    currentSlice = 0
+    lowerWidth = 0
+    upperWidth = 0
+    useMask = FALSE
+  }
+}
+module ImageLoad {
+  internal {
+    frame = "249 485 192 72"
+    moduleGroupName = ""
+    showNetworkPanel = true
+    windows {
+      window _default {
+        geometry = "721 387 473 366"
+        relativePosition = "-0.0010 -0.1240"
+        sizeHint = "473 366"
+        wasOpen = no
+      }
+    }
+  }
+  fields {
+    instanceName = ImageLoad1
+    filename = C:/Users/haita/Downloads/TP1_Données/radio_thorax_sombre.png
+    autoLoad = TRUE
+    readRaw = FALSE
+    rawX = 1
+    rawY = 1
+    rawZ = 1
+    rawC = 1
+    rawT = 1
+    rawU = 1
+    dataTypeRaw = "unsigned int8"
+    planarConfig = Contiguous
+    byteOrder = LittleEndian
+    dataOffset = 0
+    pageSizeHint = "0 0 0 0 0 0"
+    suppressErrorLog = FALSE
+    dicomIgnoreHalfVoxelShift = FALSE
+    enableCheckSumTests = FALSE
+  }
+}
+module ImagePropertyConvert {
+  internal {
+    frame = "265 397 160 72"
+    moduleGroupName = ""
+    showNetworkPanel = true
+    windows {
+      window _default {
+        geometry = "800 245 336 649"
+        relativePosition = "0.0042 -0.2616"
+        sizeHint = "317 649"
+        wasOpen = no
+      }
+    }
+  }
+  fields {
+    instanceName = ImagePropertyConvert1
+    changeDimensionInfo = FALSE
+    cDimInfo = ""
+    tDimInfo = ""
+    uDimInfo = ""
+    a00 = 1
+    a01 = 0
+    a02 = 0
+    a03 = 0
+    a10 = 0
+    a11 = 1
+    a12 = 0
+    a13 = 0
+    a20 = 0
+    a21 = 0
+    a22 = 1
+    a23 = 0
+    a30 = 0
+    a31 = 0
+    a32 = 0
+    a33 = 1
+    worldMatrix = "1 0 0 0
+0 1 0 0
+0 0 1 0
+0 0 0 1"
+    changeDatatype = TRUE
+    datatype = float
+    changePageSize = FALSE
+    pageSizeX = 32
+    pageSizeY = 32
+    pageSizeZ = 1
+    pageSizeC = 1
+    pageSizeT = 1
+    pageSizeU = 1
+    changeMinGrayValue = FALSE
+    minGrayValue = 0
+    changeMaxGrayValue = FALSE
+    maxGrayValue = 1
+    changeWorldMatrix = FALSE
+    voxelSizeX = 1
+    voxelSizeY = 1
+    voxelSizeZ = 1
+    autoApply = TRUE
+  }
+}
+module Arithmetic1 {
+  internal {
+    frame = "281 309 128 72"
+    moduleGroupName = ""
+    showNetworkPanel = true
+    windows {
+      window _default {
+        geometry = "813 536 285 66"
+        relativePosition = "-0.0021 0.0203"
+        sizeHint = "282 66"
+        wasOpen = no
+      }
+    }
+  }
+  fields {
+    instanceName = Arithmetic11
+    function = Add
+    constant = 1
+  }
+}
+module Arithmetic1 {
+  internal {
+    frame = "313 221 112 72"
+    moduleGroupName = ""
+    showNetworkPanel = true
+    windows {
+      window _default {
+        geometry = "815 537 285 66"
+        relativePosition = "-0.0010 0.0213"
+        sizeHint = "282 66"
+        wasOpen = no
+      }
+    }
+  }
+  fields {
+    instanceName = Arithmetic12
+    function = Log
+    constant = 0.5
+  }
+}
+module Arithmetic1 {
+  internal {
+    frame = "273 125 128 72"
+    moduleGroupName = ""
+    showNetworkPanel = true
+    windows {
+      window _default {
+        geometry = "817 537 285 66"
+        relativePosition = "0.0000 0.0213"
+        sizeHint = "282 66"
+        wasOpen = no
+      }
+    }
+  }
+  fields {
+    instanceName = Arithmetic13
+    function = Multiply
+    constant = 45.99
+  }
+}
+connections {
+  ImagePropertyConvert.input0 = ImageLoad.output0
+  Arithmetic1.input0 = ImagePropertyConvert.output0
+  View2D.inImage = Arithmetic13.output0
+  ImageStatistics.input0 = Arithmetic13.output0
+  ImagePropertyConvert1.input0 = ImageLoad1.output0
+  Arithmetic11.input0 = ImagePropertyConvert1.output0
+  Arithmetic12.input0 = Arithmetic11.output0
+  Arithmetic13.input0 = Arithmetic12.output0
+}
+networkModel = ""
